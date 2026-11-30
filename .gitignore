@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# macOS
+.DS_Store
+
+# dbt
+target/
+logs/
+dbt_packages/
